@@ -1,0 +1,149 @@
+"""1. Positive or Negative
+Take a number from the user and use a ternary operator to print "Positive" if the number is greater than
+or equal to 0, otherwise print "Negative"."""
+num=int(input("enter the number"))
+result=("Positive" if num>=0 else "Negative")
+print(result)
+
+"""2. Even or Odd
+Take an integer from the user and use a ternary operator to print "Even" or "Odd"."""
+num=int(input("enter an integer:"))
+result=("Even" if num%2==0 else "odd")
+print(result)
+
+"""3. Eligible to Vote
+Take the user's age and use a ternary operator to print "Eligible to vote" if age is 18 or above, otherwise
+"Not eligible"."""
+age=int(input("enter you age:"))
+result=("Eligible to vote" if age>=18 else "Not eligible")
+print(result)
+
+"""4. Find the Larger Number
+Take two numbers from the user and use a ternary operator to print the larger number."""
+a=int(input("enter a first number:"))
+b=int(input("enter a second number:"))
+larger=(a if a > b else b)
+print("larger number:", larger)
+
+"""5. Pass or Fail
+Take marks from the user and use a ternary operator to print "Pass" if marks are 35 or above, otherwise
+"Fail"."""
+marks=int(input("enter the marks:"))
+result=("Pass" if marks>35 else "Fail")
+print(result)
+
+"""2. Match Case 
+1. Day of the Week
+Take a number from 1–7 and use match-case to print the corresponding day.
+1 → Monday
+2 → Tuesday
+3 → Wednesday
+4 → Thursday
+5 → Friday
+6 → Saturday
+7 → Sunday"""
+day=int(input("enter a number in b/w 1 to 7:"))
+match day:
+     case 1:
+         print("Monday")
+     case 2:
+         print("Tuesday")
+     case 3:
+         print("Wednesday")
+     case 4:
+         print("Thursday")
+     case 5:
+         print("Friday")
+     case 6:
+         print("saturday")
+     case 7:
+         print("sunday")
+     case _:
+         print("invalid")
+
+"""2. Simple Calculator
+Take two numbers and an operator (+, -, *, /) from the user. Use match-case to perform the selected
+operation."""
+a=float(input("enter a number:"))
+b=float(input("enter a number:"))
+operator=input("enter a operator(+,-,*,/):")
+match operator:
+       case "+":
+           print("result:",a+b)
+       case "-":
+           print("result:",a-b)
+       case "*":
+           print("result:",a*b)
+       case "/":
+            if b != 0:
+              print("result:",a/b)
+            else:
+              print("cannot divided by zero")
+       case _:
+           print("invalid")
+
+"""3. Menu Selection
+Display the following menu. Take the user's choice and use match-case to print the selected operation.
+1. Add Student
+2. View Student
+3. Update Student
+4. Delete Student"""
+print("1.add student")
+print("2.view student")
+print("3.update student")
+print("4.delete student")
+choice=int(input("enter your choice:"))
+match choice:
+    case 1:
+        print("add student")
+    case 2:
+        print("view student")
+    case 3:
+        print("update student")
+    case 4:
+        print("delete student")
+    case _:
+        print("invalid")
+    
+
+"""4. Grade Description
+Take a grade (A, B, C, D, F) and use match-case to display the corresponding description.
+A → Excellent
+B → Very Good
+C → Good
+D → Needs Improvement
+F → Fail"""
+grade=input("enter grade (A,B,C,D,F):")
+match grade:
+    case "A":
+        print("Excellent")
+    case "B":
+        print("Very Good")
+    case "C":
+        print("Good")
+    case "D":
+        print("Needs improvement")
+    case "F":
+        print("Fail")
+    case _:
+        print("invalid")
+
+"""5. Traffic Signal
+Take a traffic-light color (red, yellow, green) and use match-case to display the corresponding action.
+Red → Stop
+Yellow → Wait
+Green → Go
+Any other value → Invalid signal"""
+color=input("enter traffic signal color:")
+match color:
+    case "red":
+        print("Stop")
+    case "Yellow":
+        print("Wait")
+    case "Green":
+        print("Go")
+    case _ :
+        print("invalid")
+        
+
+
